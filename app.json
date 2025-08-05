@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "bolt-expo-nativewind",
-    "slug": "bolt-expo-nativewind",
+    "name": "Metro",
+    "slug": "Metro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -29,6 +29,9 @@
       "eas": {
         "projectId": "885a1179-5e23-4e88-823f-e5e6a92da694"
       }
+    },
+    "android": {
+      "package": "com.pedroceleste.boltexponativewind"
     }
   }
 }
